@@ -4,7 +4,7 @@
 
 A simulated Husky robot that autonomously explores forest environments and detects and classifies animals using ROS 2 and Gazebo.
 
-**My contribution:** Mission decision-making, autonomous exploration, coverage monitoring and system integration.
+**My contribution:** Mission decision-making and system integration.
 
 [View Project](https://github.com/honglinhnguyen-alt/Robotic_Studio1)
 
